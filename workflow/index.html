@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#20362c"><meta name="description" content="以真实用户体验为主线的GARVEE场景化经营完整工作流：从需求发现、商品适配到内容生产、站内引导与持续改进。"><meta property="og:title" content="从真实处境，到完整方案 · GARVEE场景经营手册"><meta property="og:description" content="12个执行阶段、完整操作手册、条件模块示例与团队任务清单。"><title>真实场景，完整方案 — GARVEE 场景经营手册</title><link rel="stylesheet" href="styles.css?v=3"><script defer src="app.js?v=3"></script></head>
+<body><a class="skip" href="#main">跳到主要内容</a>
+<aside class="rail" aria-label="桌面导航"><a class="brand" href="#main" aria-label="GARVEE 场景经营手册首页">GARVEE<i></i></a><div class="brand-caption">SCENARIO PLAYBOOK</div><div class="rail-label">探索这份手册</div><nav><a href="#overview"><span>01</span>流程全景</a><a href="#execution"><span>02</span>逐阶段执行</a><a href="#conditions"><span>03</span>条件与模块</a><a href="#content"><span>04</span>内容生产</a><a href="#handbook"><span>05</span>完整手册</a><a href="#launch"><span>06</span>落地与分工</a></nav><div class="rail-bottom"><a href="handbook.md" download>下载完整手册 ↗</a><a href="tasks.csv" download>下载执行清单 ↗</a><div class="progress-track"><div class="progress-fill" id="reading-progress"></div></div><span id="reading-label">阅读进度 0%</span><p>v3 · 2026.12.22<br>方法设计 / 待场景验证</p></div></aside>
+<header class="mobile-head"><a class="brand" href="#main">GARVEE<i></i></a><button id="menu-toggle" class="js-only" aria-expanded="false" aria-controls="mobile-menu">目录 ☰</button><nav id="mobile-menu" class="mobile-menu" hidden aria-label="移动端导航"><a href="#overview"><span>01</span>流程全景</a><a href="#execution"><span>02</span>逐阶段执行</a><a href="#conditions"><span>03</span>条件与模块</a><a href="#content"><span>04</span>内容生产</a><a href="#handbook"><span>05</span>完整手册</a><a href="#launch"><span>06</span>落地与分工</a></nav></header>
+<main id="main"><div class="wrap"><div class="topline"><span><span class="dot"></span>场景化经营 · 完整工作流</span><a href="#handbook">阅读完整手册 ↗</a></div>
+<section class="hero" aria-labelledby="hero-title"><div><div class="eyebrow">REAL NEEDS. COMPLETE SOLUTIONS.</div><h1 id="hero-title">从真实处境，<br>到<em>完整方案。</em></h1><p class="hero-intro">理解用户想改变什么，帮他看见可能，<br>再把选择、准备与行动，一步步变得清楚。</p><div class="hero-actions"><a class="primary" href="#execution">探索执行流程 <span>↗</span></a><a class="text-link" href="#handbook">阅读全文</a></div></div><div class="hero-diagram" aria-label="体验主线：被理解、被启发、有把握、愿意行动"><div class="diagram-head">一段值得被认真对待的体验</div><div class="hero-step"><b>01</b><div><strong>被理解</strong><small>这就是我正在经历的问题</small></div></div><div class="hero-step"><b>02</b><div><strong>被启发</strong><small>原来，我可以实现这样的改变</small></div></div><div class="hero-step"><b>03</b><div><strong>有把握</strong><small>我知道什么适合我，为什么</small></div></div><div class="hero-step"><b>04</b><div><strong>愿意行动</strong><small>我知道接下来该做什么</small></div></div><div class="diagram-foot">继续覆盖实际使用与持续改善 ↺</div></div></section>
+<div class="scope-ribbon"><div><small>体验方式</small><strong>直接浏览 ＋ 按条件引导</strong></div><div><small>经营重心</small><strong>站内体验，带动内外协作</strong></div><div><small>当前范围</small><strong>暂不纳入价格与库存</strong></div></div>
+<noscript><p class="noscript-note">完整手册与下载文件均可直接阅读。启用JavaScript后可使用阶段切换、示例切换和筛选。</p></noscript>
+<section class="section" id="overview" aria-labelledby="overview-title"><div class="section-head"><div><div class="section-kicker">01 / THE BIG PICTURE</div><h2 id="overview-title">同一个目标，两条工作线。</h2></div><p class="section-sub">用户看到的是一条清晰的行动路径。团队在背后，让需求、商品和内容相互印证。</p></div>
+<div class="tabs js-only" role="tablist" aria-label="全景视图"><button id="journey-tab" role="tab" aria-selected="true" aria-controls="journey-panel">用户体验</button><button id="operations-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="operations-panel">内部经营</button></div>
+<div id="journey-panel" role="tabpanel" aria-labelledby="journey-tab"><div class="flow-track"><div class="flow-node"><span class="num">01</span><h3>认出处境</h3><p>从真实困扰与使用愿望开始。</p></div><div class="flow-node"><span class="num">02</span><h3>看见改变</h3><p>展示可信的结果与可行路径。</p></div><div class="flow-node"><span class="num">03</span><h3>找到适配</h3><p>直接浏览，或带入自己的条件。</p></div><div class="flow-node"><span class="num">04</span><h3>知道怎样做</h3><p>理解取舍、准备与必要支持。</p></div><div class="flow-node"><span class="num">05</span><h3>行动与使用</h3><p>购买、测量或准备，再反馈问题。</p></div></div><div class="loop-note">↺ 用户可以从任何相关入口进入；体验优先级不等于必须按顺序填完一份问卷。</div></div>
+<div id="operations-panel" role="tabpanel" aria-labelledby="operations-tab" hidden><div class="operations-overview"><div class="op-block"><small>01</small><h3>事实与线索</h3><p>商品、说明书、用户经历与市场表达。</p></div><div class="op-block"><small>02</small><h3>场景与问题</h3><p>明确目标、现状、约束和隐藏障碍。</p></div><div class="op-block"><small>03</small><h3>方案与规则</h3><p>按任务、能力、商品建立条件方案。</p></div><div class="op-block"><small>04</small><h3>体验与内容</h3><p>编排浏览、引导和必要的媒体内容。</p></div><div class="op-block"><small>05</small><h3>验证与发布</h3><p>核事实、测理解、走真实操作与入口。</p></div><div class="op-block"><small>06</small><h3>反馈与修订</h3><p>定位问题，修改规则、商品资料或表达。</p></div></div><div class="loop-note">↺ 商品与用户证据并行准备，确定性推荐在对应适配规则核验后发布。</div></div></section>
+<section class="section" id="execution" aria-labelledby="execution-title"><div class="section-head"><div><div class="section-kicker">02 / FROM INPUT TO DELIVERY</div><h2 id="execution-title">每一步，都有交付标准。</h2></div><p class="section-sub">选择一个阶段，查看从什么开始、具体怎么做、谁来负责，以及何时进入下一步。</p></div><div class="phase-layout"><div class="phase-list js-only" role="tablist" aria-orientation="vertical" aria-label="12个执行阶段"><button class="phase-btn" role="tab" aria-selected="true" tabindex="0" aria-controls="phase-detail" id="phase-P0" data-phase="0"><small>P0</small><span>绑定执行范围</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P1" data-phase="1"><small>P1</small><span>建立可信事实</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P2" data-phase="2"><small>P2</small><span>双向发现场景</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P3" data-phase="3"><small>P3</small><span>定义真实场景</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P4" data-phase="4"><small>P4</small><span>整理问题与任务</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P5" data-phase="5"><small>P5</small><span>设计完整方案</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P6" data-phase="6"><small>P6</small><span>确认适配规则</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P7" data-phase="7"><small>P7</small><span>编排浏览与引导</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P8" data-phase="8"><small>P8</small><span>制作内容与媒体</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P9" data-phase="9"><small>P9</small><span>验证与修订</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P10" data-phase="10"><small>P10</small><span>发布与站内分发</span></button><button class="phase-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="phase-detail" id="phase-P11" data-phase="11"><small>P11</small><span>反馈与持续改进</span></button></div><div class="phase-detail" id="phase-detail" role="tabpanel" aria-labelledby="phase-P0"><div class="detail-meta">P0 · 绑定执行范围</div><h3>先把执行条件写清楚。</h3><p>确定市场、场景、商品资料责任人与发布能力，再进入数据和内容生产。完整的12个阶段及其输入、操作、交付物和验收标准，请阅读下方手册第03章。</p><a class="read-link" href="#chapter-03">查看完整阶段表 ↗</a></div></div></section>
+<section class="section" id="conditions" aria-labelledby="conditions-title"><div class="section-head"><div><div class="section-kicker">03 / FIT THE REAL SITUATION</div><h2 id="conditions-title">完整考虑，按需出现。</h2></div><p class="section-sub">每个场景都有自己的条件。安装、工具、改造与服务，只有确实帮助完成任务时才加入。</p></div><div class="scenario-layout"><div class="scenario-panel"><div class="eyebrow">MODULE LOGIC / 方法演示</div><h3 id="scenario-title">车库温控</h3><p id="scenario-description">围绕用户目标和具体实施路径，决定哪些模块应该出现。</p><div class="js-only"><label for="scenario-select">换一个情境，看看模块如何变化</label><select id="scenario-select"><option value="climate">车库温控</option><option value="organize">可直接摆放的工具收纳</option><option value="replace">已有设备的配件替换</option></select></div><p class="micro">这些是用于说明条件逻辑的假设情境，未核验SKU，不构成商品推荐或安装指导。</p></div><div id="module-list" aria-live="polite"><p>模块应根据具体环境和任务出现，完整规则见手册第09—11章。</p></div></div><div class="scope-callout"><strong>缺少商品，不等于省略这个需求。</strong>必要但未由GARVEE提供的商品，说明用途与选购规格；需要专业服务时，提供寻找与选择的方法。本期不推荐外购渠道或具体服务商。</div><a class="read-link" href="#chapter-10">阅读“满足、不满足、未知、冲突”四种规则结果 ↗</a></section>
+<section class="section" id="content" aria-labelledby="content-title"><div class="section-head"><div><div class="section-kicker">04 / CONTENT WITH A JOB TO DO</div><h2 id="content-title">每一种内容，都解决一个问题。</h2></div><p class="section-sub">先确定用户需要理解什么，再选择表达形式。所有内容共用已核实的商品事实和方案。</p></div><div class="content-matrix"><article class="content-type"><div class="asset-symbol" aria-hidden="true">Aa</div><h3>专业文章</h3><p>解释规划、选型、对比、实施和维护中的具体决定。</p><a href="#chapter-12">查看制作流程 ↗</a></article><article class="content-type"><div class="asset-symbol" aria-hidden="true">▷</div><h3>视频</h3><p>展示需要观察动作、顺序或空间关系的内容。</p><a href="#chapter-12">查看制作流程 ↗</a></article><article class="content-type"><div class="asset-symbol" aria-hidden="true">▧</div><h3>图片与示意</h3><p>让布局、改善结果和配件位置更容易理解。</p><a href="#chapter-12">查看制作流程 ↗</a></article><article class="content-type"><div class="asset-symbol" aria-hidden="true">⇢</div><h3>流程与决策图</h3><p>把步骤顺序和条件选择变得清楚、可检查。</p><a href="#chapter-12">查看制作流程 ↗</a></article></div><div class="pipeline"><strong>统一生产顺序</strong><span>问题与资料 → 结构或脚本 → 事实审核 → 制作 → 核验 → 发布与更新</span></div></section>
+<section class="section" id="handbook" aria-labelledby="handbook-title"><div class="section-head"><div><div class="section-kicker">05 / THE COMPLETE HANDBOOK</div><h2 id="handbook-title">细节都在这里。</h2></div><p class="section-sub">从数据字段到发布回退，完整保留操作方法。按章节阅读，也可以直接搜索某个问题。</p></div><div class="manual-toolbar js-only"><div class="search-box"><label class="sr-only" for="manual-search">搜索完整手册</label><input id="manual-search" type="search" placeholder="搜索：配件、未知、验收、AI视频…" autocomplete="off"></div><button class="ghost" id="clear-search">清除</button><button class="ghost" id="expand-all">全部展开</button><button class="ghost" id="collapse-all">收起</button><button class="ghost" id="print-guide">打印 / PDF</button></div><div class="search-status" id="search-status" aria-live="polite">完整手册 · 20个章节与附录</div><div class="empty-result" id="search-empty" hidden>没有找到相关章节。试试更短的词，或清除搜索查看全部。</div><details class="chapter" id="chapter-01"><summary><span class="chapter-no">01</span><h3>目标、范围与成功标准</h3></summary><div class="chapter-content"><p>核心目标：理解用户真实处境，展示值得实现的改变，并通过适配商品、完整方案和必要支持，帮助用户有把握地采取行动、实现目标。</p>
+<p>用户体验优先级：被理解→被启发→有把握→愿意行动；实际使用成功与后续维护继续覆盖。这个顺序指导内容组织，不强制所有访客从头阅读。</p>
+<p>已确认的业务边界：</p>
+<ul>
+<li>内部包括站内体验和经营协作，以站内用户体验为主；SEO/GEO属于外部发现与获客。</li>
+<li>专题支持直接浏览与按条件引导两条路径。</li>
+<li>GARVEE缺少必要商品或配件时，说明用途、规格与选购注意；本期不提供具体外购渠道推荐。</li>
+<li>需要第三方服务时提供寻找、比较、选择的方法；本期不建设服务商列表、询价或预约。</li>
+<li>安装、改造、工具、配件、服务与扩展均按实际条件触发；不适用就不展示。</li>
+<li>保留内部新品评估，但“匹配不到商品”不自动转为采购或商品开发。</li>
+</ul>
+<p>首轮成功应首先验证：用户识别自己的处境、理解方案差异、能选对分支、知道还需准备什么，并能采取适合其阶段的下一步。点击、停留和订单变化分别观察；不能单独证明共鸣、任务成功或增量利润。</p></div></details><details class="chapter" id="chapter-02"><summary><span class="chapter-no">02</span><h3>工作流全景</h3></summary><div class="chapter-content"><h3>用户体验视图</h3>
+<div class="manual-flow" aria-label="流程阅读顺序"><span>站内与外部发现</span><span>被理解</span><span>被启发</span><span>浏览或条件引导</span><span>方案与实施支持</span><span>行动与反馈</span></div>
+
+<h3>内部经营与生产视图</h3>
+<div class="manual-flow" aria-label="流程阅读顺序"><span>商品与用户证据</span><span>双向发现</span><span>场景与问题树</span><span>方案核验</span><span>体验与内容</span><span>发布与反馈</span></div>
+
+<p>通用生产过程：准备数据→发现候选→定义场景→验证问题→设计方案→验证适配→设计体验→制作内容→测试发布→持续修订。需求与商品证据可以并行准备；页面中的确定性推荐必须等待相应方案核验。</p></div></details><details class="chapter" id="chapter-03"><summary><span class="chapter-no">03</span><h3>阶段任务、责任与放行</h3></summary><div class="chapter-content"><p>角色可以由同一人兼任，但每项任务只能有一个明确的主责人；技能要求和审核职责不能因兼任而省略。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>输入</th>
+<th>具体操作</th>
+<th>交付物</th>
+<th>主责</th>
+<th>进入下一阶段的条件/失败回退</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0 范围绑定</td>
+<td>业务方向、现有站与资源</td>
+<td>确定市场、语言、试点、发布环境、责任人和数据来源</td>
+<td>执行简报</td>
+<td>场景运营</td>
+<td>缺条件则只做独立可完成部分，阻塞项列明</td>
+</tr>
+<tr>
+<td>P1 数据准备</td>
+<td>商品、FAQ、说明书、政策</td>
+<td>建立ID、清洗单位、核对覆盖、标注来源和时间</td>
+<td>事实库及缺口清单</td>
+<td>商品/数据</td>
+<td>关键资料无法对应SKU则退回补齐</td>
+</tr>
+<tr>
+<td>P2 双向发现</td>
+<td>系列词典、用户线索、关键词工具</td>
+<td>产品扩词、提取场景、场景扩词、识别新系列</td>
+<td>关键词与场景候选</td>
+<td>研究/运营</td>
+<td>保留原词和关系；无法说明需求则仅作候选</td>
+</tr>
+<tr>
+<td>P3 场景定义</td>
+<td>候选与真实材料</td>
+<td>明确人、触发、目标、现状、限制和替代办法</td>
+<td>场景档案及优先级</td>
+<td>场景运营</td>
+<td>需明确一个可理解的目标；过宽则拆分</td>
+</tr>
+<tr>
+<td>P4 问题研究</td>
+<td>用户原文、搜索问题、AI候选</td>
+<td>清洗、聚类、证据核对、补问隐藏问题</td>
+<td>问题树与取证任务</td>
+<td>研究/客服</td>
+<td>关键假设未支持则补证据或收窄承诺</td>
+</tr>
+<tr>
+<td>P5 方案设计</td>
+<td>场景、任务、条件、商品事实</td>
+<td>任务→能力→商品；列配件与实施要求</td>
+<td>方案分支与清单</td>
+<td>运营/品类</td>
+<td>关键步骤不能实现则保留缺口，不称完整方案</td>
+</tr>
+<tr>
+<td>P6 适配确认</td>
+<td>规格、条件规则、商品目录</td>
+<td>核硬约束、包含件、兼容和目录范围</td>
+<td>已审规则与商品分流</td>
+<td>品类/产品</td>
+<td>未知或冲突退回资料核验；不适配则排除</td>
+</tr>
+<tr>
+<td>P7 体验编排</td>
+<td>已审方案与问题树</td>
+<td>设计浏览与引导、模块触发、下一步行动</td>
+<td>页面结构与分支说明</td>
+<td>运营/设计</td>
+<td>每项内容能回答明确用户问题</td>
+</tr>
+<tr>
+<td>P8 内容制作</td>
+<td>事实包、素材、页面结构</td>
+<td>制作文案、文章、视频、图示和决策树</td>
+<td>内容资产包</td>
+<td>内容/设计</td>
+<td>事实和商品审核通过，素材权利与标识明确</td>
+</tr>
+<tr>
+<td>P9 验证</td>
+<td>预览版、规则、代表性用户任务</td>
+<td>检查事实、分支、理解、操作、可读取性</td>
+<td>问题单与复验记录</td>
+<td>运营/商品/开发</td>
+<td>严重错配和误导问题解决；覆盖边界记录</td>
+</tr>
+<tr>
+<td>P10 发布</td>
+<td>通过验收的版本</td>
+<td>核商品链接与事实版本、发布、配置入口、回读、记基线</td>
+<td>发布记录与回退版本</td>
+<td>发布负责人</td>
+<td>线上与审核版本一致，关键入口可用</td>
+</tr>
+<tr>
+<td>P11 持续运营</td>
+<td>反馈、事件、订单、商品资料变化</td>
+<td>定位原因、建立工单、修订、复验</td>
+<td>版本更新与复盘</td>
+<td>场景运营</td>
+<td>任务以复验结果关闭，提出建议不等于完成</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="chapter" id="chapter-04"><summary><span class="chapter-no">04</span><h3>数据库与事实管理</h3></summary><div class="chapter-content"><h3>4.1 业务对象</h3>
+<p>按业务关联建立表，再决定技术实现。初期可以用关系清晰的表格/CSV验证字段；如果已有可用数据库，直接复用。关系数据库保存结构化事实和关联，文件存储保存原件，语义检索用于辅助发现，不承担兼容判定。本期不设计价格与库存接入。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>主键与主要字段</th>
+<th>关键规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>产品系列</td>
+<td>series_id、类目、标准短语、同义词、排除词、语言</td>
+<td>核心词不自动等于官方类目；同义词需确认</td>
+</tr>
+<tr>
+<td>商品与变体</td>
+<td>product_id、variant_id、SKU、series_id、型号</td>
+<td>SKU重复或缺失先处理；具体推荐落到正确变体</td>
+</tr>
+<tr>
+<td>商品事实</td>
+<td>fact_id、实体ID、字段、值、单位、适用条件、来源ID、审核状态</td>
+<td>用字段级证据支撑主张；冲突不覆盖原件</td>
+</tr>
+<tr>
+<td>商品目录范围</td>
+<td>variant_id、市场、是否纳入本期目录、商品链接、记录时间</td>
+<td>仅确定匹配范围与链接；不代表实时可售、库存或配送承诺</td>
+</tr>
+<tr>
+<td>FAQ与政策</td>
+<td>question_id、答案、适用范围、来源、版本、有效期</td>
+<td>全站政策与单型号要求分开</td>
+</tr>
+<tr>
+<td>需求证据</td>
+<td>evidence_id、类型、原文、原系统ID/URL、时间、市场、上下文</td>
+<td>用户私密资料留原系统；复用脱敏内容和引用</td>
+</tr>
+<tr>
+<td>关键词</td>
+<td>keyword_id、原词、标准化、市场、语言、来源、时间窗、指标、父查询</td>
+<td>近义和不同来源估计量不能直接叠加</td>
+</tr>
+<tr>
+<td>场景</td>
+<td>scenario_id、角色、触发、目标、现状、条件、边界、版本、负责人</td>
+<td>场所只是一项条件，不能替代目标</td>
+</tr>
+<tr>
+<td>问题</td>
+<td>question_id、原问法、标准问法、任务、条件、证据、答案状态</td>
+<td>原问法与规范问法都保存</td>
+</tr>
+<tr>
+<td>方案与规则</td>
+<td>solution_id、rule_id、任务、条件表达、候选、排除、未知处理、版本</td>
+<td>规则必须能解释和复验</td>
+</tr>
+<tr>
+<td>商品关系</td>
+<td>relation_id、主体、对象、关系类型、条件、数量、依据</td>
+<td>已含、配件、替代、共购和套装分开</td>
+</tr>
+<tr>
+<td>内容与素材</td>
+<td>content_id、URL、类型、场景/问题/事实/规则ID、语言、版本、状态</td>
+<td>跨页面复用同一事实，避免多份手工真相</td>
+</tr>
+<tr>
+<td>反馈与工单</td>
+<td>issue_id、触发证据、影响对象、责任人、验收、复验、状态</td>
+<td>保留继承、替代与重开记录</td>
+</tr>
+</tbody>
+</table></div>
+<p>核心追溯链：需求证据→问题→任务/条件→规则→方案/SKU→页面模块/素材→用户行为或反馈→修改任务。一个场景ID不足以定位哪条规则或事实出错。</p>
+<h3>4.2 入库操作</h3>
+<ol>
+<li>登记来源系统、读取方式、负责人、字段、覆盖范围和更新时间；区分全量、抽样和失败。</li>
+<li>保存原件及导入批次，不直接在原始层修改内容。</li>
+<li>对齐商品、变体、SKU和系列，核对记录数、唯一性及无法关联的比例。</li>
+<li>标准化尺寸、重量、电力、容量等单位，同时保留原值和来源。市场差异、测试口径差异不做无依据换算。</li>
+<li>抽取“参数—条件—限制—包含件—安装/维护要求”，形成事实卡。</li>
+<li>检测来源冲突；由对应资料责任人确认。不能用“页面比较新”自动推翻型号说明书，也不能忽视已核实的修订说明。</li>
+<li>发布已确认事实集；对缺失、冲突、过期和不适用分别记录。</li>
+<li>新增或变更事实后，按关联ID查找受影响的规则、方案和页面。</li>
+</ol>
+<h3>4.3 更新节奏</h3>
+<p>商品规格、包含件、说明书及政策按版本变化更新；客服与退货主题建议按周归纳。发布前核对影响推荐的事实版本和商品链接。具体更新时效由资料责任人和来源能力确定；本期不接入或同步价格/库存，也不把这项能力作为推荐与发布的前提。</p></div></details><details class="chapter" id="chapter-05"><summary><span class="chapter-no">05</span><h3>产品与场景双向发现</h3></summary><div class="chapter-content"><h3>5.1 路线A：从商品发现可能的场景</h3>
+<ol>
+<li>从系列、标题、属性和说明书抽取标准产品短语，建立同义词/排除词。</li>
+<li>选择一批系列作为种子，固定市场、语言、渠道、预算和查询范围。</li>
+<li>取得相关词、长尾、搜索问题和已有站内表达；保存查询条件与分页覆盖。</li>
+<li>提取场所、使用者、任务、对象、痛点、预算、时间与环境约束。</li>
+<li>把相近表达聚为候选，但保留导致方案变化的条件。</li>
+<li>写出候选场景句：谁，在什么触发下，希望完成什么，目前有什么条件和困难。</li>
+</ol>
+<p>示例：<code>folding workbench for small garage</code>保留“folding workbench”产品短语和“small garage”条件；“需要恢复停车空间”是可能的动机，需另找证据，不能写成词面事实。</p>
+<h3>5.2 路线B：从场景反推产品与遗漏需求</h3>
+<ol>
+<li>用场景＋关键条件＋任务展开表达，例如场景短词、限制词、问题问法分别查询。</li>
+<li>提取出现的产品短语和所需能力，对齐已知系列。</li>
+<li>新出现的系列进入候选词典，经确认后回填路线A。</li>
+<li>将每项能力映射到任务，防止把只是同时出现的商品全放进方案。</li>
+<li>对照当前商品库，记录匹配依据、疑似缺口和未知，不在此步直接宣布可推荐。</li>
+</ol>
+<h3>5.3 独立任务入口</h3>
+<p>从客服、站内搜索零结果、评论、项目经历、退货和访谈中直接发现任务。用户可能说“想让这里舒服一点”“每次收拾太麻烦”，未必说出产品名。搜索量低、只有一个核心品类，也可以是有价值场景；不设跨三类商品的硬门槛。</p>
+<h3>5.4 清洗与停止条件</h3>
+<p>保留复合名词、否定、型号、数值与单位。<code>without drilling</code>不能清洗成<code>drilling</code>；同样的词在不同市场或产品语境可能含义不同。AI辅助归类与提出关系，人工确认歧义词和高影响映射。</p>
+<p>每轮交付“新增有效场景/问题/系列、重复率、关键未知和下一步”，不要只交关键词数量。新增决策信息很少时停止扩词；为补齐关键未知开展定向取证，而非无限扩展所有词。</p></div></details><details class="chapter" id="chapter-06"><summary><span class="chapter-no">06</span><h3>定义与选择值得经营的场景</h3></summary><div class="chapter-content"><p>场景档案至少包含：角色、触发事件、当前做法、已有资产、期望变化、主要困扰、关键限制、任务步骤、替代办法、证据、未知、范围及负责人。</p>
+<p>场景粒度判断：如果变化只影响排序或展示，作为同一场景的参数；如果会改变目标、主要任务链或方案结构，考虑拆成子场景；只有存在独立用户需求和内容价值时才建立独立页面，避免每个参数组合都生成URL。</p>
+<p>用户研究应追问最近一次真实经历：何时发生、当时怎么处理、试过什么、为什么没继续、最后花了什么成本、什么结果才值得改变。泛泛询问“你会不会买”或只让AI扮演用户，不能验证需求。</p>
+<p>候选评估并列看六项：需求证据、问题重要性、可供方案、可解释的差异、内容/维护成本、经营可能性。初期用高/中/低＋理由，不用未经校准的精确总分。关键任务无法兑现时先补齐、收窄或暂停；证据薄弱但战略价值高的场景进入探索池，不包装成已验证需求。</p></div></details><details class="chapter" id="chapter-07"><summary><span class="chapter-no">07</span><h3>问题采集、清洗与答案建设</h3></summary><div class="chapter-content"><h3>7.1 多来源采集</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>采集对象</th>
+<th>证据用途与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客服/站内搜索/评论/退货</td>
+<td>用户原句、上下文、阶段、问题结果</td>
+<td>真实障碍线索；非全市场比例</td>
+</tr>
+<tr>
+<td>Reddit及其他公开讨论</td>
+<td>完整提问与必要回复、时间、语境、原链接</td>
+<td>具体经历和解决办法；转帖需识别，热度非需求规模</td>
+</tr>
+<tr>
+<td>Google问题与相关搜索</td>
+<td>查询、地区语言、采样时间、问题与来源</td>
+<td>市场表达与内容结构；不是独立真实搜索量</td>
+</tr>
+<tr>
+<td>Semrush可用Prompt资料</td>
+<td>原文、Topic、平台、地区、报表时间、可用回答与引用</td>
+<td>平台覆盖内的表达；不视作全量真实用户日志</td>
+</tr>
+<tr>
+<td>AI生成</td>
+<td>角色×目标×条件×任务阶段的遗漏问题</td>
+<td>假设与取证清单；不赋虚构用户、热度或频次</td>
+</tr>
+<tr>
+<td>真人访谈/任务测试</td>
+<td>经历、表达、选择过程与实际操作</td>
+<td>验证具体判断；样本边界明确，不外推普遍比例</td>
+</tr>
+</tbody>
+</table></div>
+<p>Semrush需先确认当前工具与账号实际支持的输入和导出能力。可在已取得资料里按系列、场景、同义词筛选；不能假定任意字词都能查询到全量Prompt。</p>
+<h3>7.2 清洗流水线</h3>
+<p>原件留存→排除广告及无关内容→规范拼写/单位→识别产品及条件→判断阶段与意图→去重聚类→保留分歧→绑定证据→形成问题卡→确定补证据任务。</p>
+<p>去重有两个层次：相同来源的重复记录消除；不同人提出同类问题保留来源数量但合并标准问法。只有条件和答案逻辑一致才能合并。转帖、搜索结果摘要与原帖不作为独立需求证据重复计数。</p>
+<h3>7.3 问题卡及状态</h3>
+<p>字段：问题ID、原问法、标准问法、场景与条件、任务阶段、它改变哪项决策、来源、是否AI假设、答案事实ID、答案状态、下一步、负责人。</p>
+<p>需求状态与答案状态分开：有真实问题不等于已有答案；AI提出的问题也可能是必须核验的严重遗漏。答案状态建议为待取证/部分可答/已核实可答/来源冲突/不适用。部分可答的答案明确未知及确认方式。</p>
+<p>问题树按用户过程组织：想达到什么→是否适合→如何选→还需准备什么→怎样实施→怎样确认成功→如何维护/扩展。不要仅按关键词相似度组织。</p>
+<h3>7.4 覆盖检查</h3>
+<p>每个会改变产品、配件、执行方式或是否适配的条件，都要在问题树有位置；每个关键问题都要映射到页面回答、引导问题、资料任务或明确排除。未被处理的原始问题保留原因，避免清洗后悄然消失。</p></div></details><details class="chapter" id="chapter-08"><summary><span class="chapter-no">08</span><h3>商品适配、目录范围与新品分流</h3></summary><div class="chapter-content"><p>顺序固定为：目标能力→产品系列→候选SKU/变体→硬条件→包含件及关系→目录范围与有效商品链接→适配排序。</p>
+<p>硬条件包括用途、尺寸、电力、接口、环境、安装、使用强度、地区限制等，以该类商品实际需要为准。只有硬条件通过后，才比较用户偏好、易用性、实施复杂度和维护负担。高相关度不能补偿不适配。本期不依据价格、库存或毛利给商品排序。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>结果</th>
+<th>判定</th>
+<th>消费者处理</th>
+<th>内部处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已验证适配</td>
+<td>关键条件与资料满足，属于本期商品目录</td>
+<td>推荐并解释理由；链接原商品页</td>
+<td>监测规格与关系变更</td>
+</tr>
+<tr>
+<td>条件适配</td>
+<td>只有满足明确前提才成立</td>
+<td>先展示前提与确认方法</td>
+<td>维护条件规则</td>
+</tr>
+<tr>
+<td>目录外商品</td>
+<td>明确不纳入本期可推荐目录</td>
+<td>不作为本期推荐项</td>
+<td>登记范围，不推断缺货</td>
+</tr>
+<tr>
+<td>资料未知或冲突</td>
+<td>缺关键参数或包含件证据</td>
+<td>说明需确认，暂停确定性选型</td>
+<td>资料核验工单</td>
+</tr>
+<tr>
+<td>明确不适配</td>
+<td>某硬条件不满足</td>
+<td>排除并解释关键原因</td>
+<td>保留排除规则</td>
+</tr>
+<tr>
+<td>核实商品能力缺口</td>
+<td>同义词、变体、已知规划品核查后仍无适配商品</td>
+<td>说明另需功能与选购规格</td>
+<td>新品/配件需求评估</td>
+</tr>
+</tbody>
+</table></div>
+<p>新品需求卡包含：具体未满足任务、证据、现有品为何不适配、规格需求、协同价值、实施与售后要求、验证计划。当前仅建立需求与商品能力缺口，不做价格、库存或完整采购经济性判断；进入正式开发/采购时另行评估。需求评估、采购批准、上架和纳入方案是独立状态。</p>
+<p>共现用于发现，共购用于行为参考，均不证明兼容、必需或增量。商品清单不是实际套装；本期按推荐清单组织，不创建新的套装报价或交易承诺。</p></div></details><details class="chapter" id="chapter-09"><summary><span class="chapter-no">09</span><h3>完整方案、配件与实施支持</h3></summary><div class="chapter-content"><h3>9.1 方案生成顺序</h3>
+<ol>
+<li>将用户目标拆为准备、执行、首次成功及后续使用的任务，删去不适用的阶段。</li>
+<li>每个任务写出所需能力；已有设备或已有服务能够满足时先复用。</li>
+<li>生成可行路线，比较它们对环境、改造、使用习惯和预算的要求。</li>
+<li>选出满足约束的SKU，再核连接、安装、操作、维护产生的依赖。</li>
+<li>检查主商品包含件，避免重复推荐；核配件接口、数量和适用范围。</li>
+<li>按用户已有条件裁剪清单，标明自备、另购或专业服务。</li>
+<li>从整个任务检查遗漏：买完这些是否仍有不可完成的关键步骤。</li>
+<li>由品类/产品责任人确认可承诺的范围，形成版本化方案。</li>
+</ol>
+<h3>9.2 商品与非商品关系</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>关系</th>
+<th>定义</th>
+<th>页面表达</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>必需</td>
+<td>缺少就不能完成目标且无已有替代</td>
+<td>为何需要、所需规格与数量</td>
+</tr>
+<tr>
+<td>条件必需</td>
+<td>特定环境或路径才需要</td>
+<td>触发条件及确认方法</td>
+</tr>
+<tr>
+<td>可选升级</td>
+<td>改善体验，不影响基本目标达成</td>
+<td>具体改善与新增成本</td>
+</tr>
+<tr>
+<td>替代</td>
+<td>同一能力的另一条可行路线</td>
+<td>替代哪一项，有哪些差别</td>
+</tr>
+<tr>
+<td>已包含</td>
+<td>对应变体的包装或报价已含</td>
+<td>明确无需重复购买</td>
+</tr>
+<tr>
+<td>自备/外购</td>
+<td>需要但无需或无法在GARVEE购买</td>
+<td>功能、规格、数量、适配注意</td>
+</tr>
+<tr>
+<td>专业服务</td>
+<td>特定任务需对应能力或资质</td>
+<td>何时需要、如何寻找与选择</td>
+</tr>
+<tr>
+<td>不兼容/排除</td>
+<td>某项条件不能满足</td>
+<td>关键原因和可行下一步</td>
+</tr>
+</tbody>
+</table></div>
+<p>每条关系记录源对象、目标对象、触发条件、依据、适用型号、审核人、版本。AI推导的依赖先标候选，不自动发布为必需件。</p>
+<h3>9.3 方案比较与投入取舍</h3>
+<p>比较维度由实际任务决定，常见为效果、实施难度、可恢复性、灵活性、噪声、维护和可复用程度。没有相关性的维度不强行填写。</p>
+<p>当前以定性方式解释投入：需要哪些额外部件、多少准备工作、是否涉及改造或专业服务、能否复用已有设备、以后怎样维护。只有存在依据时才说明某条路径通常更省事或减少重复购置；不输出具体价格、实时比价、金额合计或未经核算的“最便宜/性价比最高”。</p>
+<h3>9.4 DIY与第三方服务仅按需出现</h3>
+<p>先判断具体任务和型号允许的执行方式，再提供准备、工具、检查点及转专业处理的条件。涉及电气、结构或其他专业要求的内容由具备相应能力的人员核实，不因用户愿意DIY就默认可自行实施。</p>
+<p>服务指南应教用户：整理现场资料→描述希望完成的工作→通过当地适用的搜索、目录或资质查询入口寻找候选→核实服务区域和项目能力→按相同范围索取报价→比较包含项、材料、额外收费、质保和责任→保留约定。这里提供方法与核查清单，不推荐未经核实的具体公司，不承诺实时附近可用服务。</p></div></details><details class="chapter" id="chapter-10"><summary><span class="chapter-no">10</span><h3>条件推荐如何变成可执行规则</h3></summary><div class="chapter-content"><h3>10.1 规则卡</h3>
+<pre><code class="language-text">规则ID / 版本：
+适用场景及目标：
+所需输入：字段、单位、允许值、是否必需
+适用条件：
+满足时：可显示的方案、商品与模块
+不满足时：排除项、替代路径或解释
+未知时：需要确认什么、怎样测量或查找
+冲突时：暂停哪项结论、由谁核验
+依据：事实ID、说明书位置或专业确认记录
+审核人及有效状态：
+影响的页面/素材：
+复验样例：满足、不满足、未知、冲突、临界情况
+</code></pre>
+<p>条件结果至少区分满足/不满足/未知/冲突。只有满足能直接通过；未知进入查找、测量或咨询路径；冲突进入核验任务。多条规则互相矛盾时不按最后写入的一条任意推荐。</p>
+<h3>10.2 面向用户的渐进引导</h3>
+<ul>
+<li>先问目标和最能改变路线的少量条件，形成初步可比较方案。</li>
+<li>用户选择某条路线后，再问该路线独有的参数，避免一次填完所有分支。</li>
+<li>每个问题说明为何影响方案；用户可以返回修改，修改后重新计算受影响结果。</li>
+<li>保留“不知道”选项及测量/查找说明；无法确定时展示候选范围和未决条件，不伪装精确。</li>
+<li>直接浏览的用户也能看到典型适用条件；跳过引导不等于跳过必要确认。</li>
+<li>初期可以采用分支控件和规则表，不要求先建设聊天机器人。</li>
+</ul>
+<h3>10.3 结果页最少信息</h3>
+<p>目标与已选条件、适用方案、推荐理由、排除或限制、主商品与另需清单、包含件、投入与实施难度、实施支持、未知项及下一步。既有商品上下文可预填，但用户能检查与更改。</p>
+<h3>10.4 自动化边界</h3>
+<p>AI可提议字段和规则、解释已审结果、发现遗漏；不能在用户访问时自由生成未经审核的兼容关系、设备能力、价格或当地服务事实。上线先采用可追溯规则与已审知识；实时生成能力另行经过可控范围、错误率和回退验证后再决定。</p></div></details><details class="chapter" id="chapter-11"><summary><span class="chapter-no">11</span><h3>专题页与站内体验编排</h3></summary><div class="chapter-content"><h3>11.1 页面结构</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>模块</th>
+<th>要帮助用户完成什么</th>
+<th>内容与交互</th>
+<th>出现条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>处境与目标</td>
+<td>认出自己，理解页面价值</td>
+<td>具体困扰、愿望、适用范围</td>
+<td>所有场景，表达深度可不同</td>
+</tr>
+<tr>
+<td>可信改善</td>
+<td>看见值得实现的改变</td>
+<td>真实案例或明确标注的示意、使用价值</td>
+<td>有可靠依据或可说明条件</td>
+</tr>
+<tr>
+<td>方案概览</td>
+<td>快速理解可选路径</td>
+<td>典型条件、主要差异、直接浏览入口</td>
+<td>存在可行方案</td>
+</tr>
+<tr>
+<td>按我的情况选择</td>
+<td>把个人条件带入判断</td>
+<td>渐进问题、测量指引、可修改条件</td>
+<td>有会改变方案的条件</td>
+</tr>
+<tr>
+<td>适配方案与商品</td>
+<td>知道为什么选、怎样行动</td>
+<td>理由、限制、适配商品链接、另需清单</td>
+<td>相应核验通过</td>
+</tr>
+<tr>
+<td>步骤与准备</td>
+<td>知道实际怎样完成</td>
+<td>任务顺序、材料/工具、必要图示</td>
+<td>任务确实涉及相应步骤</td>
+</tr>
+<tr>
+<td>对比与投入</td>
+<td>看清取舍</td>
+<td>统一条件比较、额外准备、改造难度和灵活性</td>
+<td>存在值得比较的路线</td>
+</tr>
+<tr>
+<td>问题解答与证据</td>
+<td>消除剩余不确定性</td>
+<td>条件化答案、来源、更新时间</td>
+<td>与该分支相关</td>
+</tr>
+<tr>
+<td>服务/改造/扩展</td>
+<td>解决特定后续需求</td>
+<td>按触发规则显示相关指南</td>
+<td>仅适用时</td>
+</tr>
+<tr>
+<td>下一步行动</td>
+<td>采取适合阶段的行动</td>
+<td>购买、清单、测量或明确确认入口</td>
+<td>各关键决策点</td>
+</tr>
+</tbody>
+</table></div>
+<p>标题和开场描述具体生活或经营处境；不得虚构客户原话、故事、实测效果或使用前后结果。生成图用于清楚标识的示意，不冒充客户案例。</p>
+<h3>11.2 站内入口</h3>
+<p>首页用于发现具体困扰与改善愿望；导航用于按用途探索；商品页连接该商品真正适用的场景；站内搜索识别任务型表达；相关博客连接对应方案；买后内容连接操作和维护。每个入口说明“点进去能解决什么”，不把所有场景推荐给所有用户。</p>
+<p>优先利用现有可编辑入口，避免为了试点先改全站。页面在手机上也要能比较、返回和找到下一步；商品链接不被长篇内容埋没。用户来自某个商品或深度文章时可以直接定位相关模块。</p>
+<h3>11.3 功能实现的分层</h3>
+<p>一级：静态浏览＋典型条件卡＋真实商品链接；二级：有规则支持的条件筛选与结果；三级：可保存/打印清单、跨会话状态等。实际采用哪层取决于站点、开发和数据能力；已确认的目标是浏览＋引导，若首期平台只能支持一级，应明确其只是阶段性验证，不能声称已完成个性化推荐。</p></div></details><details class="chapter" id="chapter-12"><summary><span class="chapter-no">12</span><h3>博客、视频、图片和流程图的生产流程</h3></summary><div class="chapter-content"><h3>12.1 统一内容任务包</h3>
+<p>每项内容记录：内容ID、场景/问题/规则ID、用户阶段、目标行为、主意图、允许使用的事实及出处、需要保留的条件、未知项、对应SKU、格式、展示位置、语言、主责、审核人、版本及更新触发。</p>
+<p>生产顺序：确定用户问题→决定最佳表达形式→建立事实包→结构/脚本→初稿或分镜→事实与方案审核→正式制作→用户可理解性检查→技术处理→关联发布。</p>
+<h3>12.2 博客从哪里入手</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>适合回答的问题</th>
+<th>必备内容</th>
+<th>与专题关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规划与准备</td>
+<td>我能不能做，需要先了解什么</td>
+<td>条件、测量、投入构成和准备清单</td>
+<td>专题中的准备模块链接深入阅读</td>
+</tr>
+<tr>
+<td>选型与对比</td>
+<td>几种方案怎么选</td>
+<td>统一比较口径、适合/不适合、已知限制</td>
+<td>解释方案比较的依据</td>
+</tr>
+<tr>
+<td>实施与首次使用</td>
+<td>具体怎样完成，有哪些易错点</td>
+<td>适用型号、步骤、检查点、工具与边界</td>
+<td>承接用户选择后的任务</td>
+</tr>
+<tr>
+<td>故障与维护</td>
+<td>为什么效果不好，怎样保持可用</td>
+<td>排查范围、正常与异常、保养与转专业条件</td>
+<td>服务买后用户并反馈问题</td>
+</tr>
+<tr>
+<td>升级与扩展</td>
+<td>已有方案如何改变</td>
+<td>可复用资产、新条件、新增需求</td>
+<td>按实际升级触发，避免重复购买</td>
+</tr>
+</tbody>
+</table></div>
+<p>一个独立问题有足够深度才形成独立文章；短问题直接在专题回答。不同问法可由同一内容承接。购买准备说明和关键限制不能只藏在外链文章里。</p>
+<p>AI写作任务应要求逐项事实依据、适用条件、未知与审阅项，不允许凭常识补参数。编辑检查段落能否帮助实际决策，而非仅围绕关键词扩写。</p>
+<h3>12.3 AI辅助视频</h3>
+<ol>
+<li>选定用途：情境启发、选型解释、动作示范或问题排查。</li>
+<li>以已审方案写脚本和分镜，每个镜头记录要表达的事实、素材类型和字幕。</li>
+<li>收集获授权的真实商品图片、实拍、型号资料与必要环境素材。</li>
+<li>允许AI辅助情境示意、背景、解释动画、旁白、字幕和剪辑草案；真实操作和性能不靠生成画面证明。</li>
+<li>核对商品外观、接口、配件、动作顺序、字幕与旁白一致性；条件和限制不能只在快速小字里出现。</li>
+<li>输出适合页面的封面、字幕、文字稿与章节入口；按需提供不同画幅，避免无意义地制作全套比例。</li>
+<li>内容变更按事实ID定位涉及的镜头，修改后重审并替换旧版本。</li>
+</ol>
+<p>工具按脚本、素材、生成、剪辑、字幕这些环节选择；先用一个样片验证商品一致性、修改成本和预算，再确定具体平台。本文不承诺某个生成工具能准确还原型号和操作。</p>
+<h3>12.4 图片与示意图</h3>
+<p>先确定解释任务和所需尺寸/空间关系→制作布局草图→核事实→制作正式图片→用确定性排版标注→人工验收。AI可辅助概念背景与视觉，但商品尺寸、数量、接口和技术文字由可核资料控制。涉及布局与尺寸优先SVG、CAD或其他可编辑图形；不让图像模型决定安装可行性。</p>
+<h3>12.5 流程图与决策树</h3>
+<p>从已审规则表生成Mermaid/SVG等图形，每个判断对应rule_id，每个终点对应具体行动。逐分支检查满足、不满足、未知与冲突路径；不能有死路或默认把未知导向购买。导出图片时保留可编辑原件，并附文字版；条件更新先改规则再重生成图。</p>
+<h3>12.6 素材管理</h3>
+<p>记录来源、使用权、是否生成/示意、适用SKU、版本、语言、字幕/替代文本和关联事实。正文、商品卡、字幕、图片标注和结构化数据的条件与数字应一致。不是每个专题都需要视频或长文，制作量由用户问题决定。</p></div></details><details class="chapter" id="chapter-13"><summary><span class="chapter-no">13</span><h3>SEO/GEO作为外部发现能力</h3></summary><div class="chapter-content"><ul>
+<li>意图映射：一个主要问题簇确定一个主要承接页；专题负责完整任务，文章负责深入问题，商品页负责SKU事实。</li>
+<li>查询覆盖：长尾词、问题与自然表达用于检查遗漏，不按每个词机械建页。</li>
+<li>内容读取：正文、重要条件和内链可访问；交互结果之外也提供可理解的典型方案，避免关键内容只能藏在复杂操作后。</li>
+<li>答案表达：明确对象、条件、结论、证据及更新时间；答案可被引用时仍保留必要边界。</li>
+<li>技术基础：规范URL、索引控制、站点地图、移动体验、语义结构、图片说明、视频文字稿及适用的结构化数据。</li>
+<li>动态页面：筛选参数是否独立索引需有策略；不要批量生成近重复页面。结构化信息与可见内容一致，本专题不新增价格、库存或Offer承诺。</li>
+<li>发布后验证：实际检查可读取正文、收录和外部引用内容；爬虫访问、品牌提及、官网引用和商品推荐分别记录。</li>
+</ul>
+<p>不把FAQ、结构化数据、Markdown或llms.txt视为保证排名/引用的手段；适配方式依据平台支持和实测采用。外部发现指标与站内体验、商业结果并列报告。</p></div></details><details class="chapter" id="chapter-14"><summary><span class="chapter-no">14</span><h3>团队协作、AI职责与自动化顺序</h3></summary><div class="chapter-content"><p>场景运营是单一业务负责人，维护场景档案、优先级和跨环节状态。商品/品类负责事实与适配；研究/客服提供用户问题和语境；内容/设计负责表达；开发/发布负责真实入口、规则实现与版本；分析负责口径与反馈定位。</p>
+<p>AI可承担：抽取、语义归类、补漏问题、方案候选、规则草稿、文案/分镜、素材辅助、变化影响列表。人或权威源负责：真实经历、商品参数、适用性、专业要求、事实审核和发布决策。</p>
+<p>建议自动化顺序：</p>
+<ol>
+<li>重复采集、去重、字段标准化、关联检查和变化提示。</li>
+<li>关键词与问题候选归类、规则/内容草稿生成。</li>
+<li>已审规则计算、模块显示和商品资料变更处理。</li>
+<li>规则稳定后，再评估更复杂的导购或生成能力。</li>
+</ol>
+<p>每次交接包括输入ID与版本、目标、输出字段、允许引用来源、未知/冲突、负责人和验收条件。采集失败记录失败与覆盖，不用空结果代表没有需求。AI输出也记录模型/版本、输入范围与审核状态，便于重跑，不保存或要求私有推理过程。</p>
+<p>小团队可兼任角色，但商品适配必须有人能确认；没有相应责任人时，先完成需求和内容设计，不能把未经核验的选型上线为确定性答案。</p></div></details><details class="chapter" id="chapter-15"><summary><span class="chapter-no">15</span><h3>验证、发布与回退</h3></summary><div class="chapter-content"><h3>15.1 四类验证</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>验证</th>
+<th>具体任务</th>
+<th>通过依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>事实与方案</td>
+<td>核主张来源、关键参数、包含件、兼容、目录范围与能力缺口</td>
+<td>每条关键推荐有已审依据；未知得到正确处理</td>
+</tr>
+<tr>
+<td>规则与功能</td>
+<td>覆盖主要分支、边界、返回修改、不知道、冲突、零匹配及规格变化</td>
+<td>不出现错误适配、错误数量、静默替代或误导性承诺</td>
+</tr>
+<tr>
+<td>用户体验</td>
+<td>让目标用户在不被提示正确答案的情况下选方案、解释取舍、指出另需内容并找到下一步</td>
+<td>记录实际行为与错误；修订后再验证</td>
+</tr>
+<tr>
+<td>技术与发布</td>
+<td>手机/桌面、基础可访问、主要正文、内链、商品变体、加入购物车等实际入口</td>
+<td>预览与线上版本可核对，关键操作真实可用</td>
+</tr>
+</tbody>
+</table></div>
+<p>用户任务测试可以从少量代表性用户开始，例如覆盖主要分支的5–8人作为问题发现样本；这是建议范围，不保证代表性或统计显著。不能招募时先做内部走查，并明确尚未得到真实用户验证。</p>
+<p>阻止发布的例子：硬条件错误、必需件遗漏、把未知判为适配、虚构事实/实测、错误购买变体、关键行动无法完成。一般表达或版式问题按影响修复，不能用“整体评分不错”掩盖严重错误。</p>
+<h3>15.2 发布操作</h3>
+<p>冻结规则/内容版本→核商品链接、事实及关键政策→完成验收记录→保存旧版与回退入口→发布→回读实际URL与模块→走主要操作→记录上线时点及基线→配置站内入口。</p>
+<p>每份发布记录包含场景/页面/规则版本、发布时间、市场、数据快照、验收人、覆盖分支、遗留问题和回退方式。未验证的部分不得写为已通过。</p>
+<h3>15.3 变化与错误回退</h3>
+<div class="manual-flow" aria-label="流程阅读顺序"><span>变化信号</span><span>定位影响</span><span>暂停受影响推荐或正常更新</span><span>修订</span><span>复验</span><span>发布与关闭工单</span></div>
+
+<p>商品资料变更、链接失效或被移出本期目录时，不得静默替换为未经核验的相似商品；替代需重新通过条件检查。某方案不再成立时说明范围并调整入口；是否撤页或重定向按页面剩余价值与站点规则处理。旧图文和视频也应纳入更新范围。价格与库存变化不触发本期流程。</p></div></details><details class="chapter" id="chapter-16"><summary><span class="chapter-no">16</span><h3>运营指标、复盘与停止条件</h3></summary><div class="chapter-content"><h3>16.1 指标分层</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>层次</th>
+<th>观察什么</th>
+<th>口径与局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>共鸣与理解</td>
+<td>用户能否描述页面针对谁、期望变化和关键条件</td>
+<td>访谈、任务测试与开放反馈为主；停留不是共鸣证明</td>
+</tr>
+<tr>
+<td>选择与行动</td>
+<td>浏览方案、启动/完成引导、有效商品点击、清单查看、加购与购买</td>
+<td>分母明确用户或会话，去重一致；浏览和引导路径分开</td>
+</tr>
+<tr>
+<td>实际使用</td>
+<td>错配、缺件、安装困惑、任务完成与维护问题</td>
+<td>来源为客服/退货/回访等，不从访问推断成功</td>
+</tr>
+<tr>
+<td>经营</td>
+<td>商品访问、可识别订单、适用配件附加率及错配/缺件反馈</td>
+<td>按现有可用数据观察；本期不建设价格、库存或利润分析</td>
+</tr>
+<tr>
+<td>外部发现</td>
+<td>SEO非品牌曝光点击、AI提及、官网引用、商品卡与推荐准确性</td>
+<td>按市场、平台、时间、提示词集分别统计</td>
+</tr>
+</tbody>
+</table></div>
+<p>建议事件：场景浏览、方案查看、引导开始、条件变更、结果展示、未知分支、零匹配、商品点击、清单操作、购买及反馈。每个事件绑定场景与版本、模块或规则ID，避免采集不必要的用户隐私。具体事件名由现有分析系统规范决定。</p>
+<p>例：引导完成率＝同一统计窗内完成结果的去重会话数/启动引导的去重会话数；配件附加率＝适用主商品订单中含目标配件的订单数/适用主商品订单数，排除主商品已含该配件的订单。官网引用率按成功有效回答计算，失败、无访问、采集缺失另列。各项分母不得混用。</p>
+<p>先记录现状基线，再观察变更；季节、渠道及其他同期经营动作可能影响结果，本期未覆盖的因素明确为限制。固定核心提示词用于可比观测，新增探索题单列；相关变化不直接表述为增量效果。</p>
+<h3>16.2 建议运营节奏</h3>
+<p>发布后先验证真实入口和方案规则；首周优先看技术与选型错误；每周查看用户问题、零匹配、商品资料变更和严重缺口；积累足够使用与订单后再评估转化、错配和经营价值。搜索与AI效果按实际数据积累观察，不能承诺固定几天产生结果。</p>
+<p>每次复盘交付：发现→依据→影响对象→拟修改内容→责任人→验收→复测结果。按此闭合一项修改任务，比增加一张泛化看板更有价值。</p>
+<p>收窄或停做条件包括：关键目标无法兑现、长期没有已核实适配方案、错误与维护负担过高、用户证据否定核心假设。不能仅因短期搜索流量低就否定站内有用的场景。完整经济性评估不纳入本期流程。</p></div></details><details class="chapter" id="chapter-17"><summary><span class="chapter-no">17</span><h3>试点落地与当前待明确事项</h3></summary><div class="chapter-content"><h3>17.1 可执行的试点结构</h3>
+<p>建议第一轮只选择一个有明确目标的场景，覆盖少量真实条件分支和能完整核实的SKU。产出一套已审方案、一个浏览＋引导原型、必要的支撑内容、一次用户任务验证及修订；素材数量按任务需要决定，不强制每种都做。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>里程碑</th>
+<th>交付</th>
+<th>依赖</th>
+<th>结束标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M0 执行条件就绪</td>
+<td>试点、市场、责任人、来源、发布环境</td>
+<td>业务选择与资源确认</td>
+<td>具体任务可分配，未知有处理人</td>
+</tr>
+<tr>
+<td>M1 需求与事实可用</td>
+<td>场景档案、证据、问题树、关键商品事实</td>
+<td>资料读取与品类确认</td>
+<td>核心目标与硬条件明确</td>
+</tr>
+<tr>
+<td>M2 方案可解释</td>
+<td>条件规则、商品/配件清单、缺口</td>
+<td>M1</td>
+<td>能解释适配、排除和未知</td>
+</tr>
+<tr>
+<td>M3 体验可测试</td>
+<td>浏览与引导原型、必要内容</td>
+<td>M2及制作资源</td>
+<td>主要分支可走通，能安排用户任务</td>
+</tr>
+<tr>
+<td>M4 可发布</td>
+<td>问题修复、验收、回退、事实与链接核对</td>
+<td>M3、资料和发布能力</td>
+<td>关键事实与操作通过</td>
+</tr>
+<tr>
+<td>M5 可持续运营</td>
+<td>反馈、更新工单、首次复验</td>
+<td>真实使用及维护责任人</td>
+<td>至少一个实际问题被修订并复验</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些是依赖顺序，不是已承诺日历。排期需要结合数据准备、审核与开发产能；不把尚未绑定的资源写成十天或两周必上线。</p>
+<h3>17.2 还无法从现有资料确定的现场条件</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的资料表"><table>
+<thead>
+<tr>
+<th>事项</th>
+<th>为什么影响落地</th>
+<th>当前处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一试点的市场与产品/场景</td>
+<td>决定语言、真实环境、资料和商品范围</td>
+<td>车库只是示例，待用户选择或授权按资料成熟度推荐</td>
+</tr>
+<tr>
+<td>商品规格/说明书的权威来源及责任人</td>
+<td>决定推荐正确性与更新方式</td>
+<td>已发现历史商品资料索引，当前事实需按来源确认；不涉及价格库存</td>
+</tr>
+<tr>
+<td>站点实际交互与发布能力</td>
+<td>决定浏览＋引导如何实现</td>
+<td>待核CMS/主题/前端能力；无法实现时明确阶段性降级</td>
+</tr>
+<tr>
+<td>品类审核与内容/设计/开发资源</td>
+<td>决定哪些结论能发布、能排怎样的周期</td>
+<td>待确定角色是否有人承担；不虚构负责人</td>
+</tr>
+<tr>
+<td>现有用户证据与测试可行性</td>
+<td>决定真实性和体验验证深度</td>
+<td>可先复用授权材料；真人验证不足单列</td>
+</tr>
+<tr>
+<td>内容素材、外部工具与制作预算</td>
+<td>决定视频及媒体方式</td>
+<td>方案不依赖新增采购；需付费或外部采集时按实际授权执行</td>
+</tr>
+</tbody>
+</table></div>
+<p>前四项直接影响落地方案，适合下一轮grilling集中确认；后两项可在试点选定后核查。确认执行条件不等于授权立即对外发布。</p>
+<h3>17.3 方法来源与验证边界</h3>
+<p>本方案依据已确认的业务目标、场景经营历史方法及执行设计整理。历史资料只用于方法参考；本版没有核验当前SKU、工程参数或线上业务效果。</p>
+<blockquote>
+<p>🧠 <strong>From Hindsight memory (场景化需求挖掘：车库场景试点)</strong> — 历史方法包含产品与场景双向发现、任务到能力再到商品的条件方案，以及需求和体验反馈。方法记录不能证明当前商品适配或商业效果。</p>
+</blockquote>
+<p>可参阅<a href="https://igocc.github.io/garvee-scenario-demand-plan/framework/">历史场景经营框架</a>。本版以站内真实体验为主，价格和库存暂不纳入。</p></div></details><details class="chapter" id="chapter-18"><summary><span class="chapter-no">18</span><h3>附录A. 可直接复制的业务任务卡</h3></summary><div class="chapter-content"><pre><code class="language-text">任务ID / 所属阶段 / 场景ID：
+要解决的用户问题：
+输入记录与版本：
+具体操作：
+交付物与存放位置：
+主责人 / 审核人：
+前置依赖：
+来源与允许使用的材料：
+未知、冲突及处理方式：
+完成标准：
+复验方法与证据：
+当前状态 / 计划日期 / 实际日期：
+受影响对象 / 回退方式：
+</code></pre>
+<p>执行状态建议：未开始、进行中、待资料、待审核、待修订、待复验、完成、暂停。完成必须有交付物及验收记录。</p></div></details><details class="chapter" id="chapter-19"><summary><span class="chapter-no">19</span><h3>附录B. 车库温控的规则样例</h3></summary><div class="chapter-content"><p>以下为结构示范，所有SKU和具体工程参数留待核实。</p>
+<pre><code class="language-text">场景：希望车库在需要使用时具备合适温度。
+目标输入：只需制冷 / 需要冷暖 / 尚不确定。
+环境输入：地区与气候、空间、保温、门窗、供电、可改造条件等。
+用户约束：可接受的实施负担、使用频率、可接受改造、是否自行实施。
+
+规则示例一：
+需要冷暖 → 只保留经过资料确认能够提供对应能力的候选；
+能力参数未知 → 补资料，不把名称含“空调”视为必然能制热。
+
+规则示例二：
+某候选要求特定安装路径 → 核现场是否满足及主商品包含件；
+未知 → 提供查找/测量要求，保留待确认；
+不满足 → 排除该路线或说明经核实的改造条件。
+
+规则示例三：
+某路径确需另购连接/密封部件 → 核接口与材质等资料后给规格；
+已包含 → 明示无需重复购买；
+GARVEE不供 → 提供选购要求，不推荐外购渠道。
+
+规则示例四：
+对应任务需要专业执行 → 显示选择服务方的方法与报价核对清单；
+无需专业服务 → 不展示该模块。
+</code></pre>
+<p>穿墙孔、窗板和管线接口的密封防水，与室外机本体的散热、净距和排水要求必须区分。精确选型与安装以对应型号资料、现场条件和适用专业要求为准；不根据面积或“马力”单独生成确定结论。</p></div></details><details class="chapter" id="chapter-20"><summary><span class="chapter-no">20</span><h3>附录C. 配套资料</h3></summary><div class="chapter-content"><ul>
+<li><a href="tasks.csv">执行任务清单 CSV</a>：按P0—P11拆分的任务、前置依赖、主责角色、产出和验收；人员及日期待绑定，任务均为待执行。</li>
+<li><a href="handbook.md">完整手册 Markdown</a>：可下载、归档和继续编辑的完整正文。</li>
+</ul>
+<p>本页面用于工作流评审与团队执行准备，不是实时商品推荐或已验证的工程方案。</p></div></details></section>
+<section class="section" id="launch" aria-labelledby="launch-title"><div class="section-head"><div><div class="section-kicker">06 / MAKE IT HAPPEN</div><h2 id="launch-title">落地，需要明确的责任。</h2></div><p class="section-sub">通用流程已完整。真正启动试点前，先绑定场景、产品资料、审核人和实现能力。</p></div><div class="launch-grid"><div class="launch-note"><h3>先跑通一个真实场景</h3><p>少量真实条件分支、一组能核实的商品、一套方案、一个浏览与引导原型，以及一轮用户验证和修订。</p><ul><li>资料足够，关键适配有人确认。</li><li>模块按需制作，不强制凑齐所有媒体。</li><li>价格、库存和实时可售判断不纳入本期。</li></ul></div><div class="launch-note"><h3>启动前仍需绑定</h3><ul><li>首个市场与场景；车库只是示例。</li><li>商品规格与说明书的权威来源。</li><li>站点能支持的交互和发布方式。</li><li>品类审核与内容、设计、开发负责人。</li></ul><p>在这些条件明确前，流程可用于评审和分工，日历排期与上线承诺保持待定。</p></div></div><div class="role-toolbar js-only"><label for="role-filter">按角色查看任务<select id="role-filter"><option value="all">全部角色</option><option value="运营">运营</option><option value="商品">商品</option><option value="数据">数据</option><option value="研究">研究</option><option value="客服">客服</option><option value="设计">设计</option><option value="内容">内容</option><option value="开发">开发</option></select></label><span class="task-count" id="task-count" aria-live="polite">36 项任务 · 状态均为待执行</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="执行任务表，可横向滚动"><table class="task-table"><thead><tr><th>任务</th><th>具体操作</th><th>主责角色</th><th>操作依据</th></tr></thead><tbody id="task-body"><tr data-roles="运营|开发"><td>P0-01</td><td>确定首个场景、市场和语言，不把示例自动变成试点。</td><td>场景运营</td><td><a href="#chapter-17">查看执行细节 ↗</a></td></tr><tr data-roles="运营|开发"><td>P0-02</td><td>确认资料责任人与页面发布方式。；明确本期不接入价格、库存；未确定条件单列。</td><td>场景运营</td><td><a href="#chapter-17">查看执行细节 ↗</a></td></tr><tr data-roles="运营|开发"><td>P0-03</td><td>阶段交付与验收：绑定执行范围</td><td>场景运营</td><td><a href="#chapter-17">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P1-01</td><td>对齐产品、变体、SKU及系列。</td><td>商品 / 数据</td><td><a href="#chapter-04">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P1-02</td><td>标准化单位，保留原值、来源和版本。；区分已核实、缺失、冲突与不适用。</td><td>商品 / 数据</td><td><a href="#chapter-04">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P1-03</td><td>阶段交付与验收：建立可信事实</td><td>商品 / 数据</td><td><a href="#chapter-04">查看执行细节 ↗</a></td></tr><tr data-roles="研究|运营"><td>P2-01</td><td>产品词扩长尾，提取任务、场所、对象和约束。</td><td>研究 / 运营</td><td><a href="#chapter-05">查看执行细节 ↗</a></td></tr><tr data-roles="研究|运营"><td>P2-02</td><td>场景加条件继续展开，识别新产品系列。；保留用户任务入口及原始表达，不依赖搜索量单一判断。</td><td>研究 / 运营</td><td><a href="#chapter-05">查看执行细节 ↗</a></td></tr><tr data-roles="研究|运营"><td>P2-03</td><td>阶段交付与验收：双向发现场景</td><td>研究 / 运营</td><td><a href="#chapter-05">查看执行细节 ↗</a></td></tr><tr data-roles="运营|研究"><td>P3-01</td><td>补齐角色、触发、现状、目标、约束和替代办法。</td><td>场景运营</td><td><a href="#chapter-06">查看执行细节 ↗</a></td></tr><tr data-roles="运营|研究"><td>P3-02</td><td>用具体经历核对真实困扰与行动障碍。；按方案是否改变决定拆分场景或保留条件分支。</td><td>场景运营</td><td><a href="#chapter-06">查看执行细节 ↗</a></td></tr><tr data-roles="运营|研究"><td>P3-03</td><td>阶段交付与验收：定义真实场景</td><td>场景运营</td><td><a href="#chapter-06">查看执行细节 ↗</a></td></tr><tr data-roles="研究|客服"><td>P4-01</td><td>保留原句与语境，规范表达并识别条件。</td><td>研究 / 客服</td><td><a href="#chapter-07">查看执行细节 ↗</a></td></tr><tr data-roles="研究|客服"><td>P4-02</td><td>仅合并答案逻辑一致的问题，保留不同意见。；每个问题关联决策，标记答案已知、部分、未知或冲突。</td><td>研究 / 客服</td><td><a href="#chapter-07">查看执行细节 ↗</a></td></tr><tr data-roles="研究|客服"><td>P4-03</td><td>阶段交付与验收：整理问题与任务</td><td>研究 / 客服</td><td><a href="#chapter-07">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品"><td>P5-01</td><td>按任务→能力→产品设计可行路径。</td><td>运营 / 品类</td><td><a href="#chapter-09">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品"><td>P5-02</td><td>检查已有资产、包含件、配件与实施依赖。；比较改造难度、灵活性和定性投入；缺品给选购要求。</td><td>运营 / 品类</td><td><a href="#chapter-09">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品"><td>P5-03</td><td>阶段交付与验收：设计完整方案</td><td>运营 / 品类</td><td><a href="#chapter-09">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P6-01</td><td>先检查硬约束，再按用户偏好排序。</td><td>品类 / 产品</td><td><a href="#chapter-10">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P6-02</td><td>核接口、包含件、数量和适用型号。；分别测试满足、不满足、未知、冲突与边界情况。</td><td>品类 / 产品</td><td><a href="#chapter-10">查看执行细节 ↗</a></td></tr><tr data-roles="商品|数据"><td>P6-03</td><td>阶段交付与验收：确认适配规则</td><td>品类 / 产品</td><td><a href="#chapter-10">查看执行细节 ↗</a></td></tr><tr data-roles="运营|设计|开发"><td>P7-01</td><td>组织共鸣、启发、判断与行动的内容。</td><td>运营 / 设计</td><td><a href="#chapter-11">查看执行细节 ↗</a></td></tr><tr data-roles="运营|设计|开发"><td>P7-02</td><td>并行提供直接浏览和按条件选择路径。；只询问会改变方案的条件，给“不知道”提供查找方法。</td><td>运营 / 设计</td><td><a href="#chapter-11">查看执行细节 ↗</a></td></tr><tr data-roles="运营|设计|开发"><td>P7-03</td><td>阶段交付与验收：编排浏览与引导</td><td>运营 / 设计</td><td><a href="#chapter-11">查看执行细节 ↗</a></td></tr><tr data-roles="内容|设计|商品"><td>P8-01</td><td>先确定要解释的决定，再选择文章、视频、图片或流程图。</td><td>内容 / 设计</td><td><a href="#chapter-12">查看执行细节 ↗</a></td></tr><tr data-roles="内容|设计|商品"><td>P8-02</td><td>先审核结构和分镜，再制作正式素材。；核对型号、动作、标注、字幕和条件，区分示意与实测。</td><td>内容 / 设计</td><td><a href="#chapter-12">查看执行细节 ↗</a></td></tr><tr data-roles="内容|设计|商品"><td>P8-03</td><td>阶段交付与验收：制作内容与媒体</td><td>内容 / 设计</td><td><a href="#chapter-12">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品|开发|设计"><td>P9-01</td><td>走通主要条件分支、未知与零匹配。</td><td>运营 / 商品 / 开发</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品|开发|设计"><td>P9-02</td><td>让用户独立选方案并解释理由，观察而非提示答案。；检查手机、桌面、正文读取、链接与实际操作。</td><td>运营 / 商品 / 开发</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="运营|商品|开发|设计"><td>P9-03</td><td>阶段交付与验收：验证与修订</td><td>运营 / 商品 / 开发</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="开发|运营|内容"><td>P10-01</td><td>冻结规则和内容，核事实版本及商品链接。</td><td>发布负责人</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="开发|运营|内容"><td>P10-02</td><td>发布后回读页面并走真实入口。；连接相关导航、商品和内容，同时满足外部可读取性。</td><td>发布负责人</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="开发|运营|内容"><td>P10-03</td><td>阶段交付与验收：发布与站内分发</td><td>发布负责人</td><td><a href="#chapter-15">查看执行细节 ↗</a></td></tr><tr data-roles="运营|数据|客服|商品"><td>P11-01</td><td>区分需求不对、选型错误、表达不清和实施困难。</td><td>运营 / 分析</td><td><a href="#chapter-16">查看执行细节 ↗</a></td></tr><tr data-roles="运营|数据|客服|商品"><td>P11-02</td><td>根据事实与规则ID定位受影响页面与素材。；分配责任人、完成修改、复验后关闭任务。</td><td>运营 / 分析</td><td><a href="#chapter-16">查看执行细节 ↗</a></td></tr><tr data-roles="运营|数据|客服|商品"><td>P11-03</td><td>阶段交付与验收：反馈与持续改进</td><td>运营 / 分析</td><td><a href="#chapter-16">查看执行细节 ↗</a></td></tr></tbody></table></div><div class="hero-actions"><a class="primary" href="tasks.csv" download>下载执行任务清单 <span>↓</span></a><a class="text-link" href="handbook.md" download>下载完整手册</a><button class="ghost js-only" id="copy-link">复制页面链接</button></div><p class="source-note">本页面是场景经营方法与执行手册。示例用于解释方法，不代表已确认的商品能力、安装方案或业务效果。具体使用应回到产品资料、适用环境和负责人确认；外部SEO/GEO作为发现与触达能力分别验证。</p></section>
+<footer class="footer"><span class="brand">GARVEE<i></i></span><span>真实场景 · 完整方案 · 持续改善</span><span>2026.12.22 / v3</span></footer></div></main><div id="live-status" class="sr-only" aria-live="polite"></div><div class="toast" id="toast" role="status" hidden></div><script id="workflow-data" type="application/json">{"phases": [{"code": "P0", "title": "绑定执行范围", "purpose": "把通用方法落实到具体市场、资料和责任人。", "input": "业务目标、现有站点与可用资源", "output": "执行简报、资料来源表、责任分工", "owner": "场景运营", "roles": ["运营", "开发"], "chapter": 17, "steps": ["确定首个场景、市场和语言，不把示例自动变成试点。", "确认资料责任人与页面发布方式。", "明确本期不接入价格、库存；未确定条件单列。"], "gate": "任务能够分配，阻塞事项有处理人。", "fallback": "只推进独立可完成的部分，不承诺未绑定资源的排期。"}, {"code": "P1", "title": "建立可信事实", "purpose": "让每一条产品能力和限制都有可回查的依据。", "input": "商品目录、规格、说明书、FAQ与政策", "output": "商品事实库、系列词典、资料缺口", "owner": "商品 / 数据", "roles": ["商品", "数据"], "chapter": 4, "steps": ["对齐产品、变体、SKU及系列。", "标准化单位，保留原值、来源和版本。", "区分已核实、缺失、冲突与不适用。"], "gate": "关键事实能对应具体型号；冲突有明确处理。", "fallback": "参数不足先补资料，不由AI补成确定事实。"}, {"code": "P2", "title": "双向发现场景", "purpose": "用商品找到需求，再用真实任务发现遗漏能力。", "input": "系列词典、用户线索、关键词与问题数据", "output": "候选场景、关联词、新系列线索", "owner": "研究 / 运营", "roles": ["研究", "运营"], "chapter": 5, "steps": ["产品词扩长尾，提取任务、场所、对象和约束。", "场景加条件继续展开，识别新产品系列。", "保留用户任务入口及原始表达，不依赖搜索量单一判断。"], "gate": "候选能说明“谁想改变什么”，来源和假设分开。", "fallback": "只有词语共现而没有任务时，保留为待研究线索。"}, {"code": "P3", "title": "定义真实场景", "purpose": "明确用户当前怎样生活或工作，以及希望发生什么改变。", "input": "候选场景、客服、评论、使用经历", "output": "场景档案、关键条件、优先级", "owner": "场景运营", "roles": ["运营", "研究"], "chapter": 6, "steps": ["补齐角色、触发、现状、目标、约束和替代办法。", "用具体经历核对真实困扰与行动障碍。", "按方案是否改变决定拆分场景或保留条件分支。"], "gate": "目标与边界清晰，核心需求有证据或明确验证计划。", "fallback": "场景过宽则拆分；关键假设不成立则收窄或暂停。"}, {"code": "P4", "title": "整理问题与任务", "purpose": "把用户问出来和还没想到的问题放入同一任务过程。", "input": "用户原话、Google问题、可用Prompt与AI候选", "output": "问题树、答案状态、取证任务", "owner": "研究 / 客服", "roles": ["研究", "客服"], "chapter": 7, "steps": ["保留原句与语境，规范表达并识别条件。", "仅合并答案逻辑一致的问题，保留不同意见。", "每个问题关联决策，标记答案已知、部分、未知或冲突。"], "gate": "关键问题都有回答位置或取证任务，没有静默丢弃。", "fallback": "AI假设不得冒充真实需求；缺答案不等于删问题。"}, {"code": "P5", "title": "设计完整方案", "purpose": "从完成目标的全过程推导产品、配件与准备工作。", "input": "任务链、用户条件、商品事实", "output": "方案分支、商品关系、另需清单", "owner": "运营 / 品类", "roles": ["运营", "商品"], "chapter": 9, "steps": ["按任务→能力→产品设计可行路径。", "检查已有资产、包含件、配件与实施依赖。", "比较改造难度、灵活性和定性投入；缺品给选购要求。"], "gate": "关键步骤能够完成；局部方案明确未覆盖范围。", "fallback": "依赖未知则补证据，不将同场景共现变为必购。"}, {"code": "P6", "title": "确认适配规则", "purpose": "把推荐理由写成可解释、可复验的条件。", "input": "规格、方案、规则草稿与目录范围", "output": "已审适配规则、排除规则、未知处理", "owner": "品类 / 产品", "roles": ["商品", "数据"], "chapter": 10, "steps": ["先检查硬约束，再按用户偏好排序。", "核接口、包含件、数量和适用型号。", "分别测试满足、不满足、未知、冲突与边界情况。"], "gate": "关键推荐有依据，未知不会被当作满足。", "fallback": "不适配就排除；冲突交资料责任人确认。"}, {"code": "P7", "title": "编排浏览与引导", "purpose": "让用户先产生共鸣，再逐步获得把握。", "input": "场景档案、已审方案、问题树", "output": "页面结构、分支交互、模块触发规则", "owner": "运营 / 设计", "roles": ["运营", "设计", "开发"], "chapter": 11, "steps": ["组织共鸣、启发、判断与行动的内容。", "并行提供直接浏览和按条件选择路径。", "只询问会改变方案的条件，给“不知道”提供查找方法。"], "gate": "每个模块有明确作用，手机端也能选对并找到下一步。", "fallback": "操作太重则简化分支；不相关模块不展示。"}, {"code": "P8", "title": "制作内容与媒体", "purpose": "用最合适的形式解释真实问题，而非凑齐素材种类。", "input": "内容任务包、已审事实与授权素材", "output": "专题文案、必要文章、视频与图示", "owner": "内容 / 设计", "roles": ["内容", "设计", "商品"], "chapter": 12, "steps": ["先确定要解释的决定，再选择文章、视频、图片或流程图。", "先审核结构和分镜，再制作正式素材。", "核对型号、动作、标注、字幕和条件，区分示意与实测。"], "gate": "内容与事实一致，可定位来源和更新对象。", "fallback": "生成素材出错则修正；无依据的效果不发布。"}, {"code": "P9", "title": "验证与修订", "purpose": "检验用户能否看懂、选对，并知道仍需准备什么。", "input": "预览页面、已审规则、代表性用户任务", "output": "问题单、修订版、验收记录", "owner": "运营 / 商品 / 开发", "roles": ["运营", "商品", "开发", "设计"], "chapter": 15, "steps": ["走通主要条件分支、未知与零匹配。", "让用户独立选方案并解释理由，观察而非提示答案。", "检查手机、桌面、正文读取、链接与实际操作。"], "gate": "严重错配、误导与行动阻断问题解决；未验证范围明确。", "fallback": "按问题归属回到资料、规则、表达或实现，修正后复验。"}, {"code": "P10", "title": "发布与站内分发", "purpose": "把审核通过的方案送到真正需要它的用户面前。", "input": "通过验收的版本、发布入口与回退版本", "output": "发布记录、实际URL、站内入口", "owner": "发布负责人", "roles": ["开发", "运营", "内容"], "chapter": 15, "steps": ["冻结规则和内容，核事实版本及商品链接。", "发布后回读页面并走真实入口。", "连接相关导航、商品和内容，同时满足外部可读取性。"], "gate": "线上与审核版本一致，主要入口和行动可用。", "fallback": "影响推荐正确性时先暂停对应模块并修复。"}, {"code": "P11", "title": "反馈与持续改进", "purpose": "让用户经历持续修正场景、商品规则和页面。", "input": "用户反馈、资料变化、行为与已有经营数据", "output": "修改任务、复验记录、场景新版本", "owner": "运营 / 分析", "roles": ["运营", "数据", "客服", "商品"], "chapter": 16, "steps": ["区分需求不对、选型错误、表达不清和实施困难。", "根据事实与规则ID定位受影响页面与素材。", "分配责任人、完成修改、复验后关闭任务。"], "gate": "至少一项真实反馈完成修改与复验，指标口径明确。", "fallback": "效果不足时检查证据与假设，不把点击或AI提及当作成功。"}], "scenarios": {"climate": {"title": "车库温控", "description": "示例条件：希望改善车库温度，所选设备路径涉及环境适配和必要安装准备。", "modules": [{"name": "环境与用途判断", "on": true, "why": "温度目标、空间与设施会改变适配路径。"}, {"name": "配件与改造说明", "on": true, "why": "本例假设路径涉及接口或围护处理；需按型号核实。"}, {"name": "专业服务选择方法", "on": true, "why": "本例假设有专业实施需求，只提供寻找与比较方法。"}, {"name": "具体设备能力与推荐", "on": false, "why": "这里没有核验SKU，示例不提供设备型号或工程参数。"}]}, "organize": {"title": "可直接摆放的工具收纳", "description": "示例条件：现有空间已满足尺寸与使用要求，选择无需墙面固定的收纳路径。", "modules": [{"name": "空间与物品匹配", "on": true, "why": "确认物品、容量、取用方式及实际尺寸。"}, {"name": "布置与使用建议", "on": true, "why": "帮助用户按取用频率组织物品和动线。"}, {"name": "结构改造与专业安装", "on": false, "why": "本例条件不需要，不因为其他场景有而添加。"}, {"name": "额外配件购物清单", "on": false, "why": "没有已核实的必要附件，不强推搭配。"}]}, "replace": {"title": "已有设备的配件替换", "description": "示例条件：用户保留原设备，仅需替换一个已确认可更换的部件。", "modules": [{"name": "型号与接口核对", "on": true, "why": "先确认原设备、部件规格与兼容依据。"}, {"name": "更换与检查说明", "on": true, "why": "在对应资料允许的范围内说明操作及检查。"}, {"name": "空间规划与场景改造", "on": false, "why": "本例目标是替换部件，不扩写无关改造。"}, {"name": "全新主设备推荐", "on": false, "why": "保留用户已有资产，避免无依据地引导重复购买。"}]}}}</script></body></html>
